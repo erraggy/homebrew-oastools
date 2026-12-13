@@ -5,21 +5,21 @@
 class Oastools < Formula
   desc "OpenAPI Specification (OAS) tools for validation, parsing, converting, and joining specs."
   homepage "https://github.com/erraggy/oastools"
-  version "1.73.0"
+  version "1.74.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/erraggy/oastools/releases/download/v1.73.0/oastools_Darwin_x86_64.tar.gz"
-      sha256 "0a831852ff429826209dc9a8fa40bf6fee2355b7aa59388ef8ad077343e6c2df"
+      url "https://github.com/erraggy/oastools/releases/download/v1.74.0/oastools_Darwin_x86_64.tar.gz"
+      sha256 "f57595f96710268d3272254c1a8e908c0ce9afa0a61d9e6de27cfa9f5b63524c"
 
       define_method(:install) do
         bin.install "oastools"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/erraggy/oastools/releases/download/v1.73.0/oastools_Darwin_arm64.tar.gz"
-      sha256 "f590f3efa20f8b2d9cba56454a2c2893e42f57d85e408240ae2f621da13fb31b"
+      url "https://github.com/erraggy/oastools/releases/download/v1.74.0/oastools_Darwin_arm64.tar.gz"
+      sha256 "5d460e3c7f06b70c1ed929d0c3eca021fb7aa7a63f8bfbb6d4a1fb4c3fa61f1f"
 
       define_method(:install) do
         bin.install "oastools"
@@ -29,15 +29,15 @@ class Oastools < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/erraggy/oastools/releases/download/v1.73.0/oastools_Linux_x86_64.tar.gz"
-      sha256 "3352a282620c8d6b8df0af366fee0334b0cf1a60d8e44e3f763793e01bb8f8a0"
+      url "https://github.com/erraggy/oastools/releases/download/v1.74.0/oastools_Linux_x86_64.tar.gz"
+      sha256 "1b71a075a7ba9f3db661b04d472bc01947e9c24ddc64be04e4b96706789f77e3"
       define_method(:install) do
         bin.install "oastools"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/erraggy/oastools/releases/download/v1.73.0/oastools_Linux_arm64.tar.gz"
-      sha256 "13197a0d761086afc580a2f477c5d69fa6a1278e0185ea8e4350ae6bee620a4b"
+      url "https://github.com/erraggy/oastools/releases/download/v1.74.0/oastools_Linux_arm64.tar.gz"
+      sha256 "2e3c8671e2264da6d94175fd763809321221cbc2dbf5bc3502bc4b33a47183df"
       define_method(:install) do
         bin.install "oastools"
       end
